@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Judging Sheet</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    padding: 20px;
+}
+h1, h2, h3 {
+    text-align: center;
+}
+.candidate, .awards {
+    background: #ffffff;
+    padding: 15px;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+th {
+    background: #eef1f4;
+}
+input, select {
+    width: 80px;
+    padding: 5px;
+    text-align: center;
+}
+.total {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: right;
+    margin-top: 10px;
+}
+.awards select {
+    width: 100%;
+    padding: 8px;
+}
+</style>
+
+<script>
+function calculateTotal(id) {
+    const intro = document.getElementById(id+"_intro").value || 0;
+    const casual = document.getElementById(id+"_casual").value || 0;
+    const formal = document.getElementById(id+"_formal").value || 0;
+    const audience = document.getElementById(id+"_audience").value || 0;
+    const overall = document.getElementById(id+"_overall").value || 0;
+
+    const total =
+        intro * 0.20 +
+        casual * 0.15 +
+        formal * 0.15 +
+        audience * 0.20 +
+        overall * 0.30;
+
+    document.getElementById(id+"_total").innerText = total.toFixed(2);
+}
+</script>
+</head>
+
+<body>
+
+<h1>Judging Score Sheet</h1>
+<p style="text-align:center;">
+Introduction 20% | Casual Wear 15% | Formal Wear 15% | Audience Impact 20% | Overall Impact 30%
+</p>
+
+<!-- CANDIDATES -->
+
+<div class="candidate">
+<h2>HUMSS – (MS.) Charisse Adelle Corros</h2>
+<table>
+<tr><td>Introduction</td><td><input id="c1_intro" oninput="calculateTotal('c1')"></td></tr>
+<tr><td>Casual Wear</td><td><input id="c1_casual" oninput="calculateTotal('c1')"></td></tr>
+<tr><td>Formal Wear</td><td><input id="c1_formal" oninput="calculateTotal('c1')"></td></tr>
+<tr><td>Audience Impact</td><td><input id="c1_audience" oninput="calculateTotal('c1')"></td></tr>
+<tr><td>Overall Impact</td><td><input id="c1_overall" oninput="calculateTotal('c1')"></td></tr>
+</table>
+<div class="total">Total: <span id="c1_total">0.00</span></div>
+</div>
+
+<div class="candidate">
+<h2>HUMSS – (MR.) Prince Ominga</h2>
+<table>
+<tr><td>Introduction</td><td><input id="c2_intro" oninput="calculateTotal('c2')"></td></tr>
+<tr><td>Casual Wear</td><td><input id="c2_casual" oninput="calculateTotal('c2')"></td></tr>
+<tr><td>Formal Wear</td><td><input id="c2_formal" oninput="calculateTotal('c2')"></td></tr>
+<tr><td>Audience Impact</td><td><input id="c2_audience" oninput="calculateTotal('c2')"></td></tr>
+<tr><td>Overall Impact</td><td><input id="c2_overall" oninput="calculateTotal('c2')"></td></tr>
+</table>
+<div class="total">Total: <span id="c2_total">0.00</span></div>
+</div>
+
+<div class="candidate">
+<h2>ABM – (MR.) Joseph Kien Elloren</h2>
+<table>
+<tr><td>Introduction</td><td><input id="c3_intro" oninput="calculateTotal('c3')"></td></tr>
+<tr><td>Casual Wear</td><td><input id="c3_casual" oninput="calculateTotal('c3')"></td></tr>
+<tr><td>Formal Wear</td><td><input id="c3_formal" oninput="calculateTotal('c3')"></td></tr>
+<tr><td>Audience Impact</td><td><input id="c3_audience" oninput="calculateTotal('c3')"></td></tr>
+<tr><td>Overall Impact</td><td><input id="c3_overall" oninput="calculateTotal('c3')"></td></tr>
+</table>
+<div class="total">Total: <span id="c3_total">0.00</span></div>
+</div>
+
+<div class="candidate">
+<h2>STEM – (MS.) Annica Narrido</h2>
+<table>
+<tr><td>Introduction</td><td><input id="c4_intro" oninput="calculateTotal('c4')"></td></tr>
+<tr><td>Casual Wear</td><td><input id="c4_casual" oninput="calculateTotal('c4')"></td></tr>
+<tr><td>Formal Wear</td><td><input id="c4_formal" oninput="calculateTotal('c4')"></td></tr>
+<tr><td>Audience Impact</td><td><input id="c4_audience" oninput="calculateTotal('c4')"></td></tr>
+<tr><td>Overall Impact</td><td><input id="c4_overall" oninput="calculateTotal('c4')"></td></tr>
+</table>
+<div class="total">Total: <span id="c4_total">0.00</span></div>
+</div>
+
+<div class="candidate">
+<h2>ICT – (MS.) Jayden Burnice A. Hermosilla</h2>
+<table>
+<tr><td>Introduction</td><td><input id="c5_intro" oninput="calculateTotal('c5')"></td></tr>
+<tr><td>Casual Wear</td><td><input id="c5_casual" oninput="calculateTotal('c5')"></td></tr>
+<tr><td>Formal Wear</td><td><input id="c5_formal" oninput="calculateTotal('c5')"></td></tr>
+<tr><td>Audience Impact</td><td><input id="c5_audience" oninput="calculateTotal('c5')"></td></tr>
+<tr><td>Overall Impact</td><td><input id="c5_overall" oninput="calculateTotal('c5')"></td></tr>
+</table>
+<div class="total">Total: <span id="c5_total">0.00</span></div>
+</div>
+
+<div class="candidate">
+<h2>ICT GR12 – (MR.) Christopher Lopo</h2>
+<table>
+<tr><td>Introduction</td><td><input id="c6_intro" oninput="calculateTotal('c6')"></td></tr>
+<tr><td>Casual Wear</td><td><input id="c6_casual" oninput="calculateTotal('c6')"></td></tr>
+<tr><td>Formal Wear</td><td><input id="c6_formal" oninput="calculateTotal('c6')"></td></tr>
+<tr><td>Audience Impact</td><td><input id="c6_audience" oninput="calculateTotal('c6')"></td></tr>
+<tr><td>Overall Impact</td><td><input id="c6_overall" oninput="calculateTotal('c6')"></td></tr>
+</table>
+<div class="total">Total: <span id="c6_total">0.00</span></div>
+</div>
+
+<div class="candidate">
+<h2>ICT GR12 – (MR.) Eizhan Abella</h2>
+<table>
+<tr><td>Introduction</td><td><input id="c7_intro" oninput="calculateTotal('c7')"></td></tr>
+<tr><td>Casual Wear</td><td><input id="c7_casual" oninput="calculateTotal('c7')"></td></tr>
+<tr><td>Formal Wear</td><td><input id="c7_formal" oninput="calculateTotal('c7')"></td></tr>
+<tr><td>Audience Impact</td><td><input id="c7_audience" oninput="calculateTotal('c7')"></td></tr>
+<tr><td>Overall Impact</td><td><input id="c7_overall" oninput="calculateTotal('c7')"></td></tr>
+</table>
+<div class="total">Total: <span id="c7_total">0.00</span></div>
+</div>
+
+<div class="candidate">
+<h2>ABM GR12 – (MS.) Alondra Sophia Alia</h2>
+<table>
+<tr><td>Introduction</td><td><input id="c8_intro" oninput="calculateTotal('c8')"></td></tr>
+<tr><td>Casual Wear</td><td><input id="c8_casual" oninput="calculateTotal('c8')"></td></tr>
+<tr><td>Formal Wear</td><td><input id="c8_formal" oninput="calculateTotal('c8')"></td></tr>
+<tr><td>Audience Impact</td><td><input id="c8_audience" oninput="calculateTotal('c8')"></td></tr>
+<tr><td>Overall Impact</td><td><input id="c8_overall" oninput="calculateTotal('c8')"></td></tr>
+</table>
+<div class="total">Total: <span id="c8_total">0.00</span></div>
+</div>
+
+<!-- AWARDS SECTION -->
+
+<div class="awards">
+<h2>🏆 Awards Selection</h2>
+
+<h3>Special Awards</h3>
+<p>Best in Introduction</p>
+<select>
+<option>Select Winner</option>
+<option>Charisse Adelle Corros</option>
+<option>Prince Ominga</option>
+<option>Joseph Kien Elloren</option>
+<option>Annica Narrido</option>
+<option>Jayden Burnice A. Hermosilla</option>
+<option>Christopher Lopo</option>
+<option>Eizhan Abella</option>
+<option>Alondra Sophia Alia</option>
+</select>
+
+<p>Best Dress</p>
+<select>
+<option>Select Winner</option>
+<option>Charisse Adelle Corros</option>
+<option>Prince Ominga</option>
+<option>Joseph Kien Elloren</option>
+<option>Annica Narrido</option>
+<option>Jayden Burnice A. Hermosilla</option>
+<option>Christopher Lopo</option>
+<option>Eizhan Abella</option>
+<option>Alondra Sophia Alia</option>
+</select>
+
+<p>People’s Choice Award</p>
+<select>
+<option>Select Winner</option>
+<option>Charisse Adelle Corros</option>
+<option>Prince Ominga</option>
+<option>Joseph Kien Elloren</option>
+<option>Annica Narrido</option>
+<option>Jayden Burnice A. Hermosilla</option>
+<option>Christopher Lopo</option>
+<option>Eizhan Abella</option>
+<option>Alondra Sophia Alia</option>
+</select>
+
+<h3>Mr. Valentines</h3>
+<p>Winner</p>
+<select>
+<option>Select</option>
+<option>Prince Ominga</option>
+<option>Joseph Kien Elloren</option>
+<option>Christopher Lopo</option>
+<option>Eizhan Abella</option>
+</select>
+
+<p>1st Runner Up</p>
+<select>
+<option>Select</option>
+<option>Prince Ominga</option>
+<option>Joseph Kien Elloren</option>
+<option>Christopher Lopo</option>
+<option>Eizhan Abella</option>
+</select>
+
+<p>2nd Runner Up</p>
+<select>
+<option>Select</option>
+<option>Prince Ominga</option>
+<option>Joseph Kien Elloren</option>
+<option>Christopher Lopo</option>
+<option>Eizhan Abella</option>
+</select>
+
+<h3>Ms. Valentines</h3>
+<p>Winner</p>
+<select>
+<option>Select</option>
+<option>Charisse Adelle Corros</option>
+<option>Annica Narrido</option>
+<option>Jayden Burnice A. Hermosilla</option>
+<option>Alondra Sophia Alia</option>
+</select>
+
+<p>1st Runner Up</p>
+<select>
+<option>Select</option>
+<option>Charisse Adelle Corros</option>
+<option>Annica Narrido</option>
+<option>Jayden Burnice A. Hermosilla</option>
+<option>Alondra Sophia Alia</option>
+</select>
+
+<p>2nd Runner Up</p>
+<select>
+<option>Select</option>
+<option>Charisse Adelle Corros</option>
+<option>Annica Narrido</option>
+<option>Jayden Burnice A. Hermosilla</option>
+<option>Alondra Sophia Alia</option>
+</select>
+
+</div>
+
+</body>
+</html>
